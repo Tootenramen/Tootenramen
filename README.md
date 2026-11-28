@@ -11,9 +11,7 @@ so most of what's below is part tool, part art.
 
 ## Start here
 
-<p align="center"><a href="https://tootenramen.github.io/SANTO/"><img src="https://raw.githubusercontent.com/Tootenramen/SANTO/main/.github/assets/santo-hero.webp" alt="SANTO, the patron saint of security. Light in. Color out." width="100%"></a></p>
-
-<h3 align="center">SANTO &middot; Stop building automation. Start owning it.</h3>
+<p align="center"><a href="https://tootenramen.github.io/SANTO/"><img src="https://raw.githubusercontent.com/Tootenramen/SANTO/main/.github/assets/santo-ad.jpg" alt="SANTO, the patron saint of security. Light in. Color out." width="100%"></a></p>
 
 <p align="center">Other platforms sell you homework. SANTO is built to hand you the finished job.<br>
 <a href="https://tootenramen.github.io/SANTO/"><b>SEE SANTO &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://github.com/Tootenramen/SANTO">Code</a></p>
