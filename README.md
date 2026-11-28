@@ -1,3 +1,12 @@
+<p align="center"><a href="https://tootenramen.github.io/SANTO/"><img src="https://raw.githubusercontent.com/Tootenramen/SANTO/main/.github/assets/see-santo.svg" alt="See the SANTO website" width="100%"></a></p>
+
+<p align="center"><a href="https://tootenramen.github.io/SANTO/"><img src="https://raw.githubusercontent.com/Tootenramen/SANTO/main/.github/assets/santo-ad.jpg" alt="SANTO. Stop building. Start owning." width="100%"></a></p>
+
+<p align="center">Other platforms sell you homework. SANTO is built to hand you the finished job.<br>
+<a href="https://tootenramen.github.io/SANTO/"><b>SEE SANTO &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://github.com/Tootenramen/SANTO">Code</a></p>
+
+---
+
 <a href="https://tootenramen.github.io"><img src="https://raw.githubusercontent.com/Tootenramen/tootenramen.github.io/main/assets/banner-aurora.svg" alt="Gustavo Freitas - SOAR and Security Automation" width="100%"></a>
 <p align="center"><b><a href="https://tootenramen.github.io">&#9654; CLICK THE BANNER TO ENTER THE FULL SITE &mdash; SOUND ON</a></b></p>
 
@@ -10,11 +19,6 @@ directly with enterprise customers at Torq. GIAC GCIH certified. I like security
 so most of what's below is part tool, part art.
 
 ## Start here
-
-<p align="center"><a href="https://tootenramen.github.io/SANTO/"><img src="https://raw.githubusercontent.com/Tootenramen/SANTO/main/.github/assets/santo-ad.jpg" alt="SANTO. Stop building. Start owning." width="100%"></a></p>
-
-<p align="center">Other platforms sell you homework. SANTO is built to hand you the finished job.<br>
-<a href="https://tootenramen.github.io/SANTO/"><b>SEE SANTO &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://github.com/Tootenramen/SANTO">Code</a></p>
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://tootenramen.github.io/OTTO/"><img src="https://raw.githubusercontent.com/Tootenramen/tootenramen.github.io/486fcb464cb8a7d6e7d6236c0f336f76ea7fdd5c/assets/shots/otto.jpg" alt="OTTO" width="100%"></a><br><b><a href="https://github.com/Tootenramen/OTTO">OTTO</a></b> &middot; <a href="https://tootenramen.github.io/OTTO/">Read it</a><br><sub>Run AI dev teams all night and make them show their homework: a guard, a kill switch, a proof gate, and Mission Control watching it all.</sub></td><td width="50%" valign="top"><a href="https://tootenramen.github.io/ResumeAI/"><img src="https://raw.githubusercontent.com/Tootenramen/tootenramen.github.io/486fcb464cb8a7d6e7d6236c0f336f76ea7fdd5c/assets/shots/resumeai.jpg" alt="ResumeAI" width="100%"></a><br><b><a href="https://github.com/Tootenramen/ResumeAI">ResumeAI</a></b> &middot; <a href="https://tootenramen.github.io/ResumeAI/">See it</a><br><sub>Boring resume? Fixed. 29 animated resume designs with copy-and-paste prompts.</sub></td></tr>
