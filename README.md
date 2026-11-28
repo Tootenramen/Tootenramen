@@ -1,8 +1,6 @@
 <a href="https://tootenramen.github.io"><img src="https://raw.githubusercontent.com/Tootenramen/tootenramen.github.io/main/assets/banner-aurora.svg" alt="Gustavo Freitas - SOAR and Security Automation" width="100%"></a>
 <p align="center"><b><a href="https://tootenramen.github.io">&#9654; CLICK THE BANNER TO ENTER THE FULL SITE &mdash; SOUND ON</a></b></p>
 
-<p align="center"><a href="https://tootenramen.github.io/SANTO/"><img src="https://raw.githubusercontent.com/Tootenramen/SANTO/main/.github/assets/see-santo.svg" alt="See the SANTO website" width="100%"></a></p>
-
 <p align="center"><a href="https://tootenramen.github.io/SANTO/"><img src="https://raw.githubusercontent.com/Tootenramen/SANTO/main/.github/assets/santo-ad.jpg" alt="SANTO. Stop building. Start owning." width="100%"></a></p>
 
 <p align="center">Other platforms sell you homework. SANTO is built to hand you the finished job.<br>
